@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Traffic_Light_Post_0: 1163364256910348703
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
